@@ -38,6 +38,7 @@ if (poluzunligi != poluzunligi || eni != eni) {
 } else {
 
     var result = poluzunligi * eni;
+    
     var ayiriladiganYuz = 0;
 
     var oyna = prompt("Xonada oyna bormi? (bor/yoq)");
