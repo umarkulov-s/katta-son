@@ -1,27 +1,33 @@
-// var arr = ["sar", "d", "ok", "var",]
-// var num = [2,31234,4231,1,2,3,9,2,1]
-// // num.sort((a,b) => a - b);
-// num.sort().reverse();
-// console.log(num);
+// var a = Math.trunc(prompt("Date kiriting")).trim();
 
 
-var st  = prompt("Sozlar yozing").trim().toLowerCase();
+// var b = prompt("date kiriting masalan: day, month, year hour....").trim();
 
-var nd = prompt("Qanday tartibda joylashsin").trim().toLowerCase();
+var over = prompt("Sanani kiriting");
 
-st = st.split(" ");
+var splites = over.split("-");
 
+var day = Math.trunc(splites[0]);
+var month = Math.trunc(splites[1]);
+var year = Math.trunc(splites[2]);
 
+var ask = prompt("qaysi sanani bimqochligingizni yozing [day,month yoki year]4").toLowerCase();
 
-if (nd == "a-z") {
+switch(ask){
 
-    st.sort();
+case "day":
+alert("Day : " + day);
+break;
+
+case "month":
+alert("Month : " + month);
+break;
+
+case "year":
+alert("Year : " + year);
+break;
+
+default:
+alert("Notogri soz yozildi");
 
 }
- else if (nd == "z-a") {
-
-    st.sort().reverse();
-
-}
-
-console.log(st);
