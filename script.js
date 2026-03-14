@@ -1,33 +1,71 @@
-// var a = Math.trunc(prompt("Date kiriting")).trim();
+// // var result = document.getElementById("res");
+// // var isShow = true;
+// // function show() {
+// //   if (isShow) {
+// //     for (let i = 0; i < 5; i++) {
+// //       result.innerHTML += `<h1>${i}</h1>`;
+// //     }
+// //   } else {
+// //     result.innerHTML = "";
+// //   }
+// //   isShow = !isShow;
+// // }
+
+// // function calc() {
+// //    console.log("hello wrld");
+// // }
+
+// // var resdate = document.getElementById('demo');
+
+// // function kkk() {
+// //    resdate.innerHTML = date();
+// // }
+// // kkk()
 
 
-// var b = prompt("date kiriting masalan: day, month, year hour....").trim();
 
-var over = prompt("Sanani kiriting");
 
-var splites = over.split("-");
+// var a = +prompt("birinchi sonni kiriting").trim();
 
-var day = Math.trunc(splites[0]);
-var month = Math.trunc(splites[1]);
-var year = Math.trunc(splites[2]);
+// var amal = prompt("amalni yozing ").trim();
 
-var ask = prompt("qaysi sanani bimqochligingizni yozing [day,month yoki year]4").toLowerCase();
+// var b = +prompt("ikkinchi sonni yozing").trim();
 
-switch(ask){
+// var result;
 
-case "day":
-alert("Day : " + day);
-break;
-
-case "month":
-alert("Month : " + month);
-break;
-
-case "year":
-alert("Year : " + year);
-break;
-
-default:
-alert("Notogri soz yozildi");
-
+// function calc(a,b) {
+//    if(amal == "+"){
+//      console.log(a + b);
+//    }
+//    else if(amal == "-"){
+//      console.log(a - b);
+//    }
+//    else if(amal == "/"){
+//      console.log(a / b);
+//    }
+//    else if(amal == "*"){
+//      console.log(a * b);
+//    }
+//    else{
+//       console.log("notogri amal kiritildi")
+//    }
+// }
+// calc(a,b);
+function def(a, b) {
+    if (a > b) {
+        return a;
+    } else {
+        return b;
+    }
 }
+
+var input = prompt("2 ta son kiriting");
+
+var sonlar = input.split(" ");
+
+var a = Number(sonlar[0]);
+var b = Number(sonlar[1]);
+
+var natija = def(a, b);
+
+console.log(natija);
